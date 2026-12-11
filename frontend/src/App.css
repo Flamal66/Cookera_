@@ -1,0 +1,31 @@
+.app-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding-bottom: 100px;
+}
+
+.main-content {
+    flex: 1;
+}
+
+.app-data-error, .app-data-loading {
+    margin: 10px 4px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+.app-data-error { background: #fff0ee; color: #9d2418; }
+.app-data-loading { background: #f1f5ef; color: var(--primary-color); }
+
+button {
+    -webkit-tap-highlight-color: transparent;
+    cursor: pointer;
+}
+
+h2 {
+    color: var(--primary-color);
+}

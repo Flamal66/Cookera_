@@ -1,0 +1,130 @@
+.ingredient-info-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.ingredient-info-container img {
+    width: 20px;
+    height: 20px;
+}
+
+.ingredient-info-container button{
+    border: none;
+    width: 40px;
+    height: 40px;
+    background-color: var(--background-color);
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.ingredient-info-container button:active{
+    transform: scale(0.90);
+}
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.45);
+    z-index: 1000;
+}
+
+.modal-content {
+    width: 90%;
+    max-width: 400px;
+    padding: 20px;
+    border-radius: 15px;
+    background-color: var(--background-color);
+    transform: scale(0);
+    opacity: 0;
+    animation: modalOpen 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    transform-origin: center;
+}
+
+@keyframes modalOpen {
+    from {
+        transform: scale(0);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.modal-content label{
+    display: flex;
+    gap: 10px;
+    font-weight: bold;
+    align-items: center;
+    position: relative;
+    bottom: 15px;
+}
+
+.modal-content input{
+    border-radius: 8px;
+    height: 40px;
+    font-weight: bold;
+    width: 100%;
+    border: none;
+    box-shadow: 1px 2px 5px rgb(210, 210, 210);
+}
+
+.modal-content select{
+    border-radius: 8px;
+    height: 40px;
+    font-weight: bold;
+    width: 100%;
+    background-color: white;
+    border: none;
+    box-shadow: 1px 2px 5px rgb(210, 210, 210);
+}
+
+.modal-content h5{
+    color: var(--secondary-color);
+}
+
+.modal-buttons{
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+}
+
+.modal-buttons button{
+    margin: 10px;
+    border: none;
+    border-radius: 15px;
+    width: 25%;
+    -webkit-tap-highlight-color: transparent;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-buttons button:active{
+    transform: scale(0.9);
+}
+
+.accept-button {
+    background-color: rgb(210, 249, 202);
+}
+
+.accept-button p {
+    color: rgb(10, 84, 10);
+}
+
+.cancel-button {
+    background-color: #ffd2d2;
+}
+
+.cancel-button p {
+    color: rgb(110, 12, 12);
+}

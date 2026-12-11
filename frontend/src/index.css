@@ -1,0 +1,18 @@
+:root {
+    --primary-color: #294D36;
+    --secondary-color: #718274;
+    --background-color: #F7F8F5;
+    --text-muted: #59665B;
+    font-family: 'DM Sans', sans-serif;
+}
+
+body {
+    background-color: #F7F8F5;
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+
+* {
+    box-sizing: border-box;
+}

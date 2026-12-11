@@ -1,0 +1,15 @@
+.stock_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.stock_header input {
+    border: none;
+    height: 30px;
+    border-radius: 10px;
+    background-color: rgb(231, 231, 231);
+    width: 35%;
+    color: var(--secondary-color);
+    padding: 10px;
+}

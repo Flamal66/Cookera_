@@ -1,0 +1,40 @@
+.profile-container { max-height: min(90vh, 720px); overflow-y: auto; justify-content: flex-start; padding: 10px 0 14px; }
+.profile-container .connexion-header { align-items: center; }
+.profile-container .connexion-header h3 { margin: 12px 0; }
+.profile-container .profile-close { margin: 0; padding: 0; }
+.profile-identity { width: 100%; box-sizing: border-box; padding: 10px 20px 18px; display: flex; flex-direction: column; align-items: center; }
+.profile-avatar { width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; background: #e8efe6; color: var(--primary-color); font-size: 24px; font-weight: 700; }
+.profile-identity h2 { margin: 12px 0 3px; color: var(--primary-color); font-size: 21px; }
+.profile-identity > p { margin: 0; color: var(--secondary-color); font-size: 14px; }
+.profile-status { display: inline-flex; align-items: center; gap: 7px; margin-top: 12px; padding: 6px 11px; border-radius: 20px; background: #e8efe6; color: var(--primary-color); font-size: 12px; }
+.profile-status span { width: 7px; height: 7px; border-radius: 50%; background: #55a66a; }
+.profile-section-list { width: 90%; margin: 0 auto 10px; border-top: 1px solid #e5e9e3; }
+.profile-section { width: 100% !important; min-height: 67px; margin: 0 !important; padding: 10px 4px; display: flex; align-items: center; justify-content: space-between; border: 0 !important; border-bottom: 1px solid #e5e9e3 !important; border-radius: 0 !important; background: transparent; text-align: left; cursor: pointer; }
+.profile-section-copy { display: flex; flex-direction: column; gap: 4px;}
+.profile-section-copy strong { color: var(--primary-color); font-size: 14px; display: flex;}
+.profile-section-copy small { color: var(--secondary-color); font-size: 11px; }
+.profile-chevron { color: var(--secondary-color); font-size: 26px; line-height: 1; }
+.profile-container .profile-logout { width: 90%; min-height: 44px; margin-top: 3px; background: #fff; color: var(--primary-color); border: 1px solid var(--primary-color); font-weight: 700; cursor: pointer; }
+.profile-health-check { width: 90%; margin: 2px 0 8px; text-align: center; }
+.profile-container .profile-health-check button { width: 100%; min-height: 40px; margin: 0; background: #f1f5ef; color: var(--primary-color); border: 1px dashed var(--primary-color); font-weight: 600; }
+.profile-container .profile-health-check button:disabled { cursor: wait; opacity: 0.7; }
+.profile-health-check p { margin: 7px 0 0; color: var(--primary-color); font-size: 12px; overflow-wrap: anywhere; }
+.profile-health-check .profile-health-error { color: #b42318; }
+.profile-note { margin: 9px 0 0; color: var(--secondary-color); font-size: 10px; }
+
+
+.profile-subwindow { z-index: 5; }
+.profile-settings { width: min(92vw, 430px); }
+.profile-settings-description { width: 88%; margin: 2px auto 14px; color: var(--secondary-color); font-size: 13px; line-height: 1.45; }
+.profile-settings-form { width: 88%; margin: 0 auto; display: flex; flex-direction: column; gap: 13px; }
+.profile-settings-form label { display: flex; flex-direction: column; gap: 6px; color: var(--primary-color); font-size: 13px; font-weight: 600; }
+.profile-settings-form input, .profile-settings-form select { width: 100%; min-height: 44px; box-sizing: border-box; padding: 10px 12px; border: 1px solid #d9e0d7; border-radius: 8px; background: #fff; color: #263326; font: inherit; font-weight: 400; }
+.profile-settings-form input:focus, .profile-settings-form select:focus { outline: 2px solid #9dbb95; outline-offset: 1px; }
+.profile-container .profile-save-button { width: 90%; min-height: 46px; margin: 2px 0 8px; border: 0; border-radius: 8px; background: var(--primary-color); color: #fff; font-weight: 700; cursor: pointer; }
+.profile-container .profile-save-button:disabled { opacity: .65; cursor: wait; }
+.profile-form-status, .profile-form-error { margin: 0; font-size: 13px; line-height: 1.4; }
+.profile-form-status { color: #287443; }
+.profile-form-error { color: #b42318; }
+.profile-unconnected { padding: 11px; border-radius: 8px; background: #f4f6f2; color: var(--secondary-color); font-size: 12px; line-height: 1.45; }
+.profile-unconnected p { margin: 4px 0 0; }
+@media (max-width: 480px) { .profile-settings { width: min(94vw, 430px); } .profile-settings-form, .profile-settings-description { width: 88%; } }

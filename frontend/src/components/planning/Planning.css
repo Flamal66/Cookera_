@@ -1,0 +1,222 @@
+.planning-header-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.planning-title {
+    width: 50%;
+}
+
+.select-week {
+    height: 30px;
+    width: 30px;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+.little-txt {
+    color: var(--secondary-color);
+    font-size: 12px;
+}
+
+.buttons-week {
+    display: flex;
+    align-items: center;
+}
+
+.empty-meal-slot {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    margin: 10px 0 20px;
+    padding: 16px;
+    border: 1px dashed #cbd7c8;
+    border-radius: 12px;
+    background: #fff;
+    color: var(--primary-color);
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.empty-meal-slot:hover {
+    background: #f2f6ef;
+}
+
+.empty-meal-slot:active {
+    transform: scale(0.99);
+}
+
+.empty-meal-slot span:last-child {
+    display: grid;
+    gap: 4px;
+}
+
+.empty-meal-slot small {
+    color: var(--secondary-color);
+}
+
+.empty-meal-slot-plus {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    flex: 0 0 38px;
+    place-items: center;
+    border-radius: 50%;
+    background: #edf1e6;
+    color: var(--primary-color);
+    font-size: 24px;
+}
+
+.planning-recipe-picker-overlay {
+    position: fixed;
+    z-index: 30;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    background: rgb(19 34 23 / 52%);
+    animation: planning-picker-fade-in 0.2s ease-out both;
+}
+
+.planning-recipe-picker {
+    position: relative;
+    width: min(100%, 460px);
+    max-height: min(80vh, 620px);
+    overflow-y: auto;
+    padding: 24px 18px 18px;
+    border-radius: 20px;
+    background: var(--background-color);
+    box-shadow: 0 16px 48px rgb(0 0 0 / 20%);
+    animation: planning-picker-rise-in 0.3s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.planning-recipe-picker h2 {
+    margin: 0 34px 4px 0;
+    color: var(--primary-color);
+    font-size: 21px;
+}
+
+.planning-recipe-picker-date {
+    margin: 0 0 16px;
+    color: var(--secondary-color);
+    text-transform: capitalize;
+}
+
+.planning-recipe-picker-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 32px;
+    height: 32px;
+    border: 0;
+    border-radius: 50%;
+    background: #eaf0e7;
+    color: var(--primary-color);
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.planning-recipe-picker-list {
+    display: grid;
+    gap: 10px;
+}
+
+.planning-recipe-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 8px;
+    border: 0;
+    border-radius: 13px;
+    background: #fff;
+    color: var(--primary-color);
+    text-align: left;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgb(30 50 35 / 8%);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.planning-recipe-option:active {
+    transform: scale(0.985);
+}
+
+.planning-recipe-option img {
+    width: 68px;
+    height: 62px;
+    flex: 0 0 68px;
+    border-radius: 9px;
+    object-fit: cover;
+}
+
+.planning-recipe-option span {
+    display: grid;
+    gap: 5px;
+}
+
+.planning-recipe-option small {
+    color: var(--secondary-color);
+}
+
+@keyframes planning-picker-fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes planning-picker-rise-in {
+    from { transform: translateY(20px); opacity: 0.8; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .empty-meal-slot,
+    .planning-recipe-picker-overlay,
+    .planning-recipe-picker,
+    .planning-recipe-option {
+        animation: none;
+        transition: none;
+    }
+}
+
+
+.generate-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90%;
+    max-width: 300px;
+    height: 50px;
+    margin-bottom: 5px;
+    border: none;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    text-align: center;
+    background-color: var(--primary-color);
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+}
+
+.generate-button:active{
+    transform: scale(0.9);
+}
+
+.generate-container {
+    display: flex;
+    justify-content: center;
+}
+
+.planning-generation-message {
+    margin: 8px auto 16px;
+    color: var(--secondary-color);
+    font-size: 13px;
+    text-align: center;
+}

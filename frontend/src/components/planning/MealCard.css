@@ -1,0 +1,219 @@
+.meal-header-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 15px;
+}
+
+.meal-container {
+    overflow-anchor: none;
+}
+
+.meal-main-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    box-shadow: 5px 4px 10px rgb(210, 210, 210);
+    border-radius: 25px;
+    position: relative;
+    bottom: 15px;
+    border: none;
+    background-color: white;
+    width: 100%;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    align-items: center;
+}
+
+.meal-type{
+    display: flex;
+    align-items: center;
+    background-color: rgb(219, 237, 200);
+    color: rgba(37, 96, 23, 0.267);
+    border-radius: 15px;
+    height:25px;
+    width: 50px;
+    justify-content: center;
+}
+
+.meal-card-container {
+    position: relative;
+}
+
+.meal-remove-button {
+    position: absolute;
+    top: -8px;
+    left: -6px;
+    z-index: 2;
+    display: grid;
+    place-items: center;
+    width: 27px;
+    height: 27px;
+    padding: 0;
+    border: 1px solid #e6d5d2;
+    border-radius: 50%;
+    background: #fff;
+    color: #8b3a31;
+    font: inherit;
+    font-size: 21px;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgb(40 30 30 / 16%);
+}
+
+.meal-remove-button:hover {
+    background: #fff4f2;
+}
+
+.meal-remove-button:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+.submeal-main-container {
+    display: flex;
+    flex-direction: row;
+}
+
+.select-recipe {
+    border: none;
+    background-color: transparent;
+    transition: transform 0.3s ease;
+}
+
+.meal-info-recipe {
+    padding-left: 10px;
+}
+
+.recipe-img {
+    border-radius: 18px;
+}
+
+.recipe-txt {
+    color: var(--primary-color);
+    height: 3px;
+}
+
+.duration {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.duration-txt{
+    padding-left: 5px;
+    color: var(--secondary-color)
+}
+
+.select-recipe.recipe-active {
+    transform: rotate(90deg);
+}
+
+.meal-details {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, opacity 0.3s ease;
+}
+
+.meal-details.details-open {
+    max-height: 500px;
+    opacity: 1;
+}
+
+.meal-details-wrapper {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, opacity 0.3s ease;
+}
+
+.meal-details-wrapper.details-open {
+    max-height: 1000px;
+    opacity: 1;
+}
+
+.meal-detail-section {
+    margin-bottom: 30px;
+}
+
+.meal-detail-section h4 {
+    color: var(--primary-color);
+}
+
+.meal-detail-section li {
+        color: var(--secondary-color);
+        margin-bottom: 8px;
+        line-height: 1.5;
+}
+
+.ingredients-list{
+    list-style: none;
+    padding-left: 40px;
+}
+
+.ingredients-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    color: var(--secondary-color);
+    font-size: 14px;
+}
+
+.progress-bar {
+    height: 8px;
+    background-color: #e5e9e3;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background-color: #39865A;
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+.validate-recipe-button:disabled p{
+    color: var(--secondary-color);
+}
+
+.validate-recipe-button {
+    border: none;
+    border-radius: 15px;
+    width: 35%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.validate-recipe-button:enabled {
+    background-color: var(--primary-color);
+    color: white;
+    font-weight: bold;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.validate-recipe-button:enabled:active {
+    transform: scale(0.97);
+}
+
+.validate-button-container {
+    height: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+input[type="checkbox"] {
+    accent-color: var(--primary-color);
+    width: 18px;
+    height: 18px;
+}
+

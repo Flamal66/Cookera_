@@ -1,0 +1,29 @@
+.day-selector {
+    display: flex;
+    justify-content: space-between;
+    gap: 6px;
+    width: 100%;
+}
+
+.day-button {
+    flex: 1;
+    aspect-ratio: 1;
+    max-width: 15%;
+    max-height: 100px;
+    border: none;
+    border-radius: 12px;
+    background-color: #e5f0f0;
+    color: var(--text-muted);
+    -webkit-tap-highlight-color: transparent;
+    cursor: pointer;
+}
+
+.active {
+    font-weight: bold;
+    color: white;
+    background-color: var(--primary-color);
+}
+
+.day-button:active{
+    transform: scale(0.97);
+}

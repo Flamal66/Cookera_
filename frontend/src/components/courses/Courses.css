@@ -1,0 +1,263 @@
+.generate-list {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.generate-list:active {
+    transform: scale(0.9);
+}
+
+.shopping-list-primary-action {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    width: 90%;
+    max-width: 300px;
+    min-height: 48px;
+    margin: 14px auto;
+    padding: 0 16px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgb(30 50 35 / 14%);
+    font: inherit;
+    font-weight: 700;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.shopping-list-primary-action::before {
+    content: "↻";
+    font-size: 20px;
+    line-height: 1;
+}
+
+.shopping-list-primary-action:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 15px rgb(30 50 35 / 18%);
+}
+
+.shopping-list-primary-action:active:not(:disabled) {
+    transform: scale(0.98);
+}
+
+.shopping-list-primary-action:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 3px;
+}
+
+.shopping-list-primary-action:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}
+
+.shopping-list-status {
+    color: var(--secondary-color);
+    font-size: 13px;
+}
+
+.shopping-list-notice {
+    margin: 12px 0;
+    padding: 11px 13px;
+    border: 1px solid #cfe2c5;
+    border-radius: 10px;
+    background: #f2f8ef;
+    color: var(--primary-color);
+    font-size: 13px;
+    line-height: 1.45;
+}
+
+.shopping-list-footer-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+    margin: 16px 0;
+}
+
+.shopping-list-footer-actions button {
+    min-width: 0;
+    min-height: 46px;
+    padding: 8px 10px;
+    border-radius: 12px;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.shopping-list-regenerate-button {
+    border: 1px solid #cbd9c8;
+    background: #f5f8f3;
+    color: var(--primary-color);
+    transition: background-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease;
+}
+
+.shopping-list-regenerate-button::before {
+    content: "↻";
+    margin-right: 6px;
+    font-size: 17px;
+    vertical-align: -1px;
+}
+
+.shopping-list-regenerate-button:hover:not(:disabled) {
+    background: #eaf1e7;
+}
+
+.shopping-list-regenerate-button:active:not(:disabled) {
+    transform: scale(0.98);
+}
+
+.shopping-list-regenerate-button:focus-visible,
+.shopping-list-footer-actions .generate-list:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 3px;
+}
+
+.shopping-list-footer-actions button:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}
+
+.shopping-list-items {
+    display: grid;
+    gap: 10px;
+    margin: 14px 0 20px;
+    padding: 0;
+    list-style: none;
+}
+
+.shopping-list-item {
+    padding: 12px;
+    border: 1px solid #e1e8dd;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 3px 10px rgb(30 50 35 / 6%);
+}
+
+.shopping-list-item-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.shopping-list-item-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    color: var(--primary-color);
+}
+
+.shopping-list-item-label input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--primary-color);
+}
+
+.shopping-list-item-label span {
+    display: grid;
+    gap: 3px;
+}
+
+.shopping-list-item-label small {
+    color: var(--secondary-color);
+}
+
+.shopping-list-item-label.is-bought span {
+    text-decoration: line-through;
+    opacity: .65;
+}
+
+.shopping-list-item-actions {
+    display: flex;
+    flex-shrink: 0;
+    gap: 6px;
+}
+
+.shopping-list-item-actions button,
+.shopping-list-cancel {
+    min-height: 34px;
+    padding: 6px 9px;
+    border: 1px solid #d5dfd1;
+    border-radius: 8px;
+    background: #f7f9f5;
+    color: var(--primary-color);
+    cursor: pointer;
+}
+
+.shopping-list-item-actions button:disabled,
+.shopping-list-cancel:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+.shopping-list-warning {
+    margin: 10px 0 0 28px;
+    padding: 9px 10px;
+    border-left: 3px solid #d49a33;
+    border-radius: 0 8px 8px 0;
+    background: #fff8e9;
+    color: #664a19;
+    font-size: 12px;
+    line-height: 1.45;
+}
+
+.shopping-list-edit {
+    display: grid;
+    gap: 7px;
+    margin: 12px 0 0 28px;
+    color: var(--primary-color);
+}
+
+.shopping-list-edit label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.shopping-list-edit input {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 40px;
+    padding: 8px 10px;
+    border: 1px solid #d5dfd1;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.shopping-list-edit small {
+    color: var(--secondary-color);
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.shopping-list-edit > div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 3px;
+}
+
+.shopping-list-cancel {
+    background: #fff;
+}
+
+@media (max-width: 420px) {
+    .shopping-list-footer-actions {
+        gap: 7px;
+    }
+    .shopping-list-footer-actions button {
+        padding: 7px 6px;
+        font-size: 12px;
+    }
+    .shopping-list-item-main {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .shopping-list-item-actions {
+        margin-left: 28px;
+    }
+}

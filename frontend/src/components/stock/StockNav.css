@@ -1,0 +1,25 @@
+.buttons-stock-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+.buttons-stock-nav button {
+    border: none;
+    -webkit-tap-highlight-color: transparent;
+    border-radius: 10px;
+    background-color: transparent;
+    color: var(--primary-color);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    transition: all 0.2s ease-in-out;
+    height: 30px;
+}
+
+.buttons-stock-nav button.active{
+    background-color: rgb(231, 231, 231);
+    transform:scale(1.1);
+}

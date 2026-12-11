@@ -1,0 +1,35 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title {
+    color: var(--primary-color);
+}
+
+.txt {
+    color: var(--secondary-color);
+}
+
+.profile_button {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    background-color: #E8EFE6;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.profile_button:active{
+    transform: scale(0.9);
+}
+
+.barre {
+    border: none;
+    border-top: 1px solid #e5e9e3;
+    width: 95%;
+}
+
